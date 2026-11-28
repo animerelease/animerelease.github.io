@@ -24,13 +24,7 @@ Automated release calendar for anime on Blu-ray, DVD & 4K UHD — updated daily 
 |Nov 16|[The Dark Crystal - 4K UHD Blu-ray](https://alltheanime.com/products/the-dark-crystal-4k-uhd-blu-ray "Anime Limited")|1|Anime Limited|4K UHD|
 |Nov 17|[Kids on the Slope Complete Collection](https://www.sentaifilmworks.com/products/816726029375-kids-on-the-slope-complete-collection-blu-ray "Sentai Filmworks")|2|Sentai Filmworks|Blu-ray|
 |Nov 23|[My Hero Academia Complete Season 6 - Blu-ray](https://alltheanime.com/products/my-hero-academia-complete-season-6-blu-ray "Crunchyroll")|1|Crunchyroll|Blu-ray|
-|Nov 24|[Argento Soma – SD Blu-ray](https://mediaocd.com/product/argento-soma-sd-blu-ray/ "Discotek")|1|Discotek|Blu-ray|
-|Nov 24|[Digimon Frontier: Season 4 (Japanese Language Version)](https://mediaocd.com/product/digimon-season-4-frontier-japanese-language-version-blu-ray/ "Discotek")|1|Discotek|Blu-ray|
-|Nov 24|[Digimon Tamers: Season 3 (Japanese Language Version)](https://mediaocd.com/product/digimon-tamers-season-3-collection-japanese-language-version-blu-ray/ "Discotek")|1|Discotek|Blu-ray|
 |Nov 24|[Dusk Beyond the End of the World Complete Collection](https://www.sentaifilmworks.com/products/816726026077-dusk-beyond-the-end-of-the-world-complete-collection-blu-ray "Sentai Filmworks")|2|Sentai Filmworks|Blu-ray|
-|Nov 24|[Lupin the IIIrd: Zenigata and the Two Lupins](https://mediaocd.com/product/lupin-the-iiird-zenigata-and-the-two-lupins-blu-ray/ "Discotek")|1|Discotek|Blu-ray|
-|Nov 24|[Paniponi Dash: Complete Series – SD Blu-ray](https://mediaocd.com/product/paniponi-dash-complete-series-sd-blu-ray/ "Discotek")|1|Discotek|Blu-ray|
-|Nov 24|[Patlabor: TV Series Collection](https://mediaocd.com/product/patlabor-tv-series-collection-blu-ray/ "Discotek")|1|Discotek|Blu-ray|
 |Nov 24|[Samurai Girls / Samurai Bride Complete Series](https://www.sentaifilmworks.com/products/816726029474-samurai-girls-samurai-bride-complete-series-blu-ray "Sentai Filmworks")|1|Sentai Filmworks|Blu-ray|
 |Nov 24|[The Dangers in My Heart (Season 2) Limited Edition SteelBook](https://www.sentaifilmworks.com/products/816726028071-the-dangers-in-my-heart-season-2-steelbook-blu-ray "Sentai Filmworks")|1|Sentai Filmworks|Blu-ray|
 |Nov 30|[Ghost in the Shell - Steelbook](https://alltheanime.com/products/ghost-in-the-shell-steelbook "Crunchyroll")|2|Crunchyroll|Blu-ray|
@@ -82,7 +76,7 @@ Automated release calendar for anime on Blu-ray, DVD & 4K UHD — updated daily 
 
 |Date|Title|Vol|Distributor|Format|
 |:---:|---|:---:|---|:---:|
-|Jan 05|[Chained Soldier (Season 2) Complete Collection](https://www.sentaifilmworks.com/products/816726020389-chained-soldier-season-2-complete-collection-blu-ray "Sentai Filmworks")|1|Sentai Filmworks|Blu-ray|
+|Jan 05|[Chained Soldier (Season 2) Complete Collection](https://www.sentaifilmworks.com/products/816726020389-chained-soldier-season-2-complete-collection-blu-ray "Sentai Filmworks")|2|Sentai Filmworks|Blu-ray|
 |Jan 11|[A Gatherer's Adventure in Isekai - Blu-ray](https://alltheanime.com/products/a-gatherers-adventure-in-isekai-blu-ray "Crunchyroll")|1|Crunchyroll|Blu-ray|
 |Jan 11|[Kizumonogatari -Koyomi Vamp- Blu-ray](https://alltheanime.com/products/kizumonogatari-koyomi-vamp-blu-ray "MVM")|1|MVM|Blu-ray|
 |Jan 12|[AD Police – 4K UHD + Blu-ray](https://mediaocd.com/product/ad-police-4k-uhd-blu-ray/ "AnimEigo")|1|AnimEigo|4K UHD|
@@ -102,6 +96,7 @@ Automated release calendar for anime on Blu-ray, DVD & 4K UHD — updated daily 
 
 |Date|Title|Vol|Distributor|Format|
 |:---:|---|:---:|---|:---:|
+|Feb 01|[KILL la KILL: Complete Box Set](https://mediaocd.com/product/kill-la-kill-complete-box-blu-ray/ "Aniplex of America")|1|Aniplex of America|Blu-ray|
 |Feb 01|[My Hero Academia Complete Season 7 - Blu-ray](https://alltheanime.com/products/my-hero-academia-complete-season-7-blu-ray "Crunchyroll")|1|Crunchyroll|Blu-ray|
 |Feb 01|[Princess Connect! Re:Dive - Blu-ray](https://alltheanime.com/products/princess-connect-blu-ray "Anime Limited")|1|Anime Limited|Blu-ray|
 |Feb 01|[Princess Connect! Re:Dive - Collector's Edition Blu-ray](https://alltheanime.com/products/princess-connect-collectors-edition "Anime Limited")|1|Anime Limited|Blu-ray|
@@ -113,9 +108,7 @@ Automated release calendar for anime on Blu-ray, DVD & 4K UHD — updated daily 
 
 |Date|Title|Vol|Distributor|Format|
 |:---:|---|:---:|---|:---:|
-|May 01|[Go Nagai World](https://mediaocd.com/product/go-nagai-world-blu-ray/ "Discotek")|1|Discotek|Blu-ray|
 |May 01|[Magical Girl Lyrical Nanoha: Reflection](https://mediaocd.com/product/magical-girl-lyrical-nanoha-reflection-blu-ray/ "Discotek")|1|Discotek|Blu-ray|
-|May 01|[Mazinger Z: TV Series](https://mediaocd.com/product/18585/ "Discotek")|2|Discotek|Blu-ray|
 |May 01|[Neo Heroic Fantasia: Arion – Collector's Edition](https://mediaocd.com/product/neo-heroic-fantasia-arion-collectors-edition-blu-ray/ "Discotek")|1|Discotek|Blu-ray|
 |May 15|[Urusei Yatsura: Always My Darling](https://mediaocd.com/product/urusei-yatsura-always-my-darling-blu-ray/ "Discotek")|1|Discotek|Blu-ray|
 
