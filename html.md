@@ -102,6 +102,7 @@ description: "Full release calendar for anime on Blu-ray, DVD & 4K UHD — every
 
 |Date|Title|Vol|Distributor|Format|
 |:---:|---|:---:|---|:---:|
+|Feb 01|[Gurren Lagann: Complete Box Set](https://mediaocd.com/product/gurren-lagann-complete-boxset-bluray/ "Aniplex of America")|1|Aniplex of America|Blu-ray|
 |Feb 01|[KILL la KILL: Complete Box Set](https://mediaocd.com/product/kill-la-kill-complete-box-blu-ray/ "Aniplex of America")|1|Aniplex of America|Blu-ray|
 |Feb 01|[My Hero Academia Complete Season 7 - Blu-ray](https://alltheanime.com/products/my-hero-academia-complete-season-7-blu-ray "Crunchyroll")|1|Crunchyroll|Blu-ray|
 |Feb 01|[Princess Connect! Re:Dive - Blu-ray](https://alltheanime.com/products/princess-connect-blu-ray "Anime Limited")|1|Anime Limited|Blu-ray|
