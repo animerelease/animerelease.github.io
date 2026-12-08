@@ -10,37 +10,6 @@ description: "Full release calendar for anime on Blu-ray, DVD & 4K UHD — every
 
 ## [2026](/year/2026)
 
-### November
-
-|Date|Title|Vol|Distributor|Format|
-|:---:|---|:---:|---|:---:|
-|Nov 02|[Angel's Egg - 4K UHD + Blu-ray](https://alltheanime.com/products/angels-egg-4k-uhd-blu-ray "Anime Limited")|1|Anime Limited|4K UHD|
-|Nov 02|[Angel's Egg 4K UHD + Blu-ray Collector's Edition](https://alltheanime.com/products/angels-egg-4k-collectors-edition "Anime Limited")|1|Anime Limited|4K UHD|
-|Nov 02|[Fate/Grand Order Absolute Demonic Front: Babylonia Part 2 - Collector's Edition Blu-ray](https://alltheanime.com/products/fate-grand-order-absolute-demonic-front-babylonia-part-2-collectors-edition-blu-ray "MVM")|1|MVM|Blu-ray|
-|Nov 02|[Godzilla Minus One 4K UHD + Blu-ray Steelbook](https://alltheanime.com/products/godzilla-minus-one-4k-uhd-blu-ray-steelbook-2026 "Anime Limited")|1|Anime Limited|4K UHD|
-|Nov 02|[Rock Is a Lady's Modesty - Blu-ray](https://alltheanime.com/products/rock-is-a-ladys-modesty-blu-ray "MVM")|1|MVM|Blu-ray|
-|Nov 09|[2.5 Dimensional Seduction Collector's Edition Blu-ray](https://alltheanime.com/products/2-5-dimensional-seduction-collectors-edition-blu-ray "MVM")|1|MVM|Blu-ray|
-|Nov 09|[Dr. STONE: SCIENCE FUTURE - Season 4 Part 2 - Blu-ray](https://alltheanime.com/products/dr-stone-season-4-part-2-blu-ray "Crunchyroll")|1|Crunchyroll|Blu-ray|
-|Nov 09|[The Apothecary Diaries - Season 1 Steelbook](https://alltheanime.com/products/the-apothecary-diaries-season-1-steelbook "Crunchyroll")|1|Crunchyroll|Blu-ray|
-|Nov 10|[Call of the Night (Season 2) Collection](https://www.sentaifilmworks.com/products/816726025872-call-of-the-night-season-2-collection-blu-ray "Sentai Filmworks")|2|Sentai Filmworks|Blu-ray|
-|Nov 16|[Girls und Panzer das Finale - Part 4 + OVA Blu-ray](https://alltheanime.com/products/girls-und-panzer-das-finale-part-4-ova-blu-ray "MVM")|1|MVM|Blu-ray|
-|Nov 16|[I Was Reincarnated as the 7th Prince So I Can Take My Time Perfecting My Magical Ability Season 2 - Blu-ray](https://alltheanime.com/products/i-was-reincarnated-as-the-7th-prince-so-i-can-take-my-time-perfecting-my-magical-ability-season-2-blu-ray "Crunchyroll")|1|Crunchyroll|Blu-ray|
-|Nov 16|[Lord of Mysteries Season 1 - Blu-ray](https://alltheanime.com/products/lord-of-mysteries-season-1-blu-ray "Crunchyroll")|1|Crunchyroll|Blu-ray|
-|Nov 16|[Perfect Blue - Blu-ray](https://alltheanime.com/products/goodbye-don-glees-blu-ray-copy "Anime Limited")|1|Anime Limited|Blu-ray|
-|Nov 16|[The Dark Crystal - 4K UHD Blu-ray](https://alltheanime.com/products/the-dark-crystal-4k-uhd-blu-ray "Anime Limited")|1|Anime Limited|4K UHD|
-|Nov 17|[Kids on the Slope Complete Collection](https://www.sentaifilmworks.com/products/816726029375-kids-on-the-slope-complete-collection-blu-ray "Sentai Filmworks")|2|Sentai Filmworks|Blu-ray|
-|Nov 23|[My Hero Academia Complete Season 6 - Blu-ray](https://alltheanime.com/products/my-hero-academia-complete-season-6-blu-ray "Crunchyroll")|1|Crunchyroll|Blu-ray|
-|Nov 24|[Dusk Beyond the End of the World Complete Collection](https://www.sentaifilmworks.com/products/816726026077-dusk-beyond-the-end-of-the-world-complete-collection-blu-ray "Sentai Filmworks")|2|Sentai Filmworks|Blu-ray|
-|Nov 24|[Samurai Girls / Samurai Bride Complete Series](https://www.sentaifilmworks.com/products/816726029474-samurai-girls-samurai-bride-complete-series-blu-ray "Sentai Filmworks")|1|Sentai Filmworks|Blu-ray|
-|Nov 24|[The Dangers in My Heart (Season 2) Limited Edition SteelBook](https://www.sentaifilmworks.com/products/816726028071-the-dangers-in-my-heart-season-2-steelbook-blu-ray "Sentai Filmworks")|1|Sentai Filmworks|Blu-ray|
-|Nov 30|[Ghost in the Shell - Steelbook](https://alltheanime.com/products/ghost-in-the-shell-steelbook "Crunchyroll")|2|Crunchyroll|Blu-ray|
-|Nov 30|[Gurren Lagann the Movie - 4K UHD Blu-ray](https://alltheanime.com/products/gurren-lagann-the-movie-4k-uhd "Anime Limited")|1|Anime Limited|4K UHD|
-|Nov 30|[Labyrinth 4K UHD Blu-ray](https://alltheanime.com/products/labyrinth-4k-uhd-blu-ray "Anime Limited")|1|Anime Limited|4K UHD|
-|Nov 30|[Overlord - Season 4 Steelbook](https://alltheanime.com/products/overlord-season-4-steelbook "Crunchyroll")|1|Crunchyroll|Blu-ray|
-|Nov 30|[Sailor Moon R - Season 2 Limited Edition Steelbook](https://alltheanime.com/products/sailor-moon-season-2-limited-edition-steelbook "Crunchyroll")|1|Crunchyroll|Blu-ray|
-|Nov 30|[SAKAMOTO DAYS Season 1 Part 2 - Blu-ray](https://alltheanime.com/products/sakamoto-days-season-1-part-2-blu-ray "Anime Limited")|1|Anime Limited|Blu-ray|
-|Nov 30|[SAKAMOTO DAYS Season 1 Part 2 - Collector's Edition Blu-ray](https://alltheanime.com/products/sakamoto-days-season-1-part-2-collectors-edition-blu-ray "Anime Limited")|1|Anime Limited|Blu-ray|
-
 ### December
 
 |Date|Title|Vol|Distributor|Format|
