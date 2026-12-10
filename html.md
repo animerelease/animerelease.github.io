@@ -72,11 +72,11 @@ description: "Full release calendar for anime on Blu-ray, DVD & 4K UHD — every
 |Date|Title|Vol|Distributor|Format|
 |:---:|---|:---:|---|:---:|
 |Feb 01|[Gurren Lagann: Complete Box Set](https://mediaocd.com/product/gurren-lagann-complete-boxset-bluray/ "Aniplex of America")|1|Aniplex of America|Blu-ray|
-|Feb 01|[Gurren Lagann: The Movie – Childhood's End/The Lights in the Sky Are Stars](https://mediaocd.com/product/gurrenlagann-the-movie-childhoods-end-the-lights-in-the-sky-are-stars-4kuhd/ "Aniplex of America")|1|Aniplex of America|4K UHD|
 |Feb 01|[KILL la KILL: Complete Box Set](https://mediaocd.com/product/kill-la-kill-complete-box-blu-ray/ "Aniplex of America")|1|Aniplex of America|Blu-ray|
 |Feb 01|[My Hero Academia Complete Season 7 - Blu-ray](https://alltheanime.com/products/my-hero-academia-complete-season-7-blu-ray "Crunchyroll")|1|Crunchyroll|Blu-ray|
 |Feb 01|[Princess Connect! Re:Dive - Blu-ray](https://alltheanime.com/products/princess-connect-blu-ray "Anime Limited")|1|Anime Limited|Blu-ray|
 |Feb 01|[Princess Connect! Re:Dive - Collector's Edition Blu-ray](https://alltheanime.com/products/princess-connect-collectors-edition "Anime Limited")|1|Anime Limited|Blu-ray|
+|Feb 01|[Puella Magi Madoka Magica: TV Series Box Set](https://mediaocd.com/product/puella-magi-madoka-magica-tv-series-box-set-blu-ray/ "Aniplex of America")|1|Aniplex of America|Blu-ray|
 |Feb 08|[Attack on Titan: The Last Attack 4K UHD + Blu-ray SteelBook](https://alltheanime.com/products/attack-on-titan-the-last-attack-4k-uhd-blu-ray-steelbook "Crunchyroll")|1|Crunchyroll|4K UHD|
 |Feb 08|[I Parry Everything Collector's Edition Blu-ray](https://alltheanime.com/products/i-parry-everything-blu-ray "MVM")|1|MVM|Blu-ray|
 |Feb 22|[Sailor Moon Sailor Stars - Season 5 Limited Edition Steelbook](https://alltheanime.com/products/sailor-moon-sailor-stars-season-5-limited-edition-steelbook "Crunchyroll")|1|Crunchyroll|Blu-ray|
